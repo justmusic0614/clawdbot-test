@@ -1,0 +1,7 @@
+{
+  "version": "1.0.0",
+  "features": {
+    "github_skill": true,
+    "auto_deploy": false
+  }
+}
